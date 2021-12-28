@@ -5,3 +5,4 @@
 | ---- | ---- | ---- | ---- | ---- |
 | /status | github activityから取得したユーザーのパラメータをJSONで返却 |  user:githubのuser id  | {"user":"ShinoharaTa","points":302,"hp":90,"power":98,"intelligence":6,"defence":6,"agility":102,"total":302,"level":13} | allUsers |
 | /register | ユーザーのGitHub情報を登録する | github_id, display_name, screen_name, image_path |成功時:`{"status":"success"}`, 失敗時(データタ不足時):`{"status":faild"}` | ? |
+| /userOGP | `/status`の情報などをもとにOGP用画像生成 | user: githubのuser id | 画像 [さんぷる](https://us-central1-d-shrine-dev.cloudfunctions.net/userOGP?user=zinntikumugai) | allUsers |
